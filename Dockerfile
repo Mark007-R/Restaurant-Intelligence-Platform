@@ -51,6 +51,7 @@ COPY src /app/src
 COPY models /app/models
 COPY manager_system/rag_chat.py /app/manager_system/rag_chat.py
 COPY manager_system/__init__.py /app/manager_system/__init__.py
+COPY manager_system/utils /app/manager_system/utils
 COPY manager_system/vector_db /app/manager_system/vector_db
 
 RUN mkdir -p /app/logs
