@@ -10,6 +10,7 @@ vaderSentiment==3.3.2
 scikit-learn==1.3.2
 faiss-cpu==1.7.4
 sentence-transformers==2.2.2
+huggingface_hub>=0.16.4,<0.26   # sentence-transformers 2.2.2 imports cached_download, removed in hub 0.26
 transformers==4.35.2
 torch==2.1.1
 matplotlib==3.8.2
@@ -27,8 +28,17 @@ colorlog==6.8.0
 python-decouple==3.8
 
 # Sprint Day-4 (Phase 3) additions: trained complaint classifier + FastAPI service
-lightgbm>=4.0
+lightgbm>=4.0,<4.7             # 4.7.0 crashes (access violation) in scripts/day04_train_complaints.py with numpy 1.26
 fastapi>=0.110
 uvicorn>=0.29
 pydantic>=2.0
 joblib>=1.3
+
+# Response cache (src/cache/rag_cache.py), tuning and baseline scripts
+redis>=5.0
+optuna>=3.0                 # scripts/day05_phase4_tuning.py
+anthropic>=0.40             # scripts/run_baselines.py
+
+# Tests
+pytest>=8.0
+httpx>=0.27                 # FastAPI TestClient
