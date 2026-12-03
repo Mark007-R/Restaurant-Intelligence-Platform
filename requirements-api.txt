@@ -12,6 +12,7 @@ redis>=5.0
 transformers==4.35.2
 torch==2.1.1
 sentence-transformers==2.2.2
+huggingface_hub>=0.16.4,<0.26   # sentence-transformers 2.2.2 imports cached_download, removed in hub 0.26
 faiss-cpu==1.7.4
 vaderSentiment==3.3.2
 nltk==3.8.1

@@ -10,6 +10,7 @@ vaderSentiment==3.3.2
 scikit-learn==1.3.2
 faiss-cpu==1.7.4
 sentence-transformers==2.2.2
+huggingface_hub>=0.16.4,<0.26   # sentence-transformers 2.2.2 imports cached_download, removed in hub 0.26
 transformers==4.35.2
 torch==2.1.1
 matplotlib==3.8.2
