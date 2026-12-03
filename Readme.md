@@ -88,6 +88,18 @@ Source: [`results/frontier_comparison.csv`](results/frontier_comparison.csv)
 
 ## Quick start
 
+Use Python 3.11. Create a virtual environment first:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate           # Windows: .venv\Scripts\activate
+```
+
+The Docker image copies `models/` and `manager_system/vector_db/`, which are git-ignored, so create them before `docker compose up`:
+
+- `python scripts/day04_train_complaints.py` writes `models/complaints_classifier.joblib`.
+- Running an analysis in the Flask manager dashboard builds the FAISS index in `manager_system/vector_db/`.
+
 ```bash
 # Production stack (FastAPI + Redis) via Docker
 docker compose up -d
