@@ -1,6 +1,6 @@
 # Runtime-only requirements for the FastAPI service (api.py).
 # This is the lean set used by the Docker image — does NOT include
-# Flask, SQLAlchemy, matplotlib, beautifulsoup, etc. that the Day-0
+# Flask, SQLAlchemy, matplotlib, etc. that the Day-0
 # Flask app drags in. Pinned loosely to match the rest of the repo.
 
 fastapi>=0.110
