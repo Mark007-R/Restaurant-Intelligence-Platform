@@ -28,7 +28,7 @@ colorlog==6.8.0
 python-decouple==3.8
 
 # Sprint Day-4 (Phase 3) additions: trained complaint classifier + FastAPI service
-lightgbm>=4.0
+lightgbm>=4.0,<4.7             # 4.7.0 crashes (access violation) in scripts/day04_train_complaints.py with numpy 1.26
 fastapi>=0.110
 uvicorn>=0.29
 pydantic>=2.0
